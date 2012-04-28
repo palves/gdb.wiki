@@ -1,4 +1,4 @@
-Welcome to Pedro Alves's WIP GDB home.
+Welcome to Pedro Alves's WIP GDB home page.
 
 The "upstream" branch is a pristine mirror from upstream; check the other branches.
 
@@ -8,3 +8,7 @@ Non-rebase branches:
 
 * itsets-v1
 * itsets-v2
+
+Contacts:
+* `palves@redhat.com`
+* `alves.ped@gmail.com`
