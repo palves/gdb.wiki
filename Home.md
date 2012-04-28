@@ -2,7 +2,7 @@ Welcome to Pedro Alves's WIP GDB home page.
 
 The "upstream" branch is a pristine mirror from upstream; check the other branches.
 
-Most of these branches are rebase branches, use "git pull --rebase" if you decide to work on top. 
+Most of these branches are rebase branches, meaning I'm rewriting history all the time, getting patches cleaned up for pushing upstream (using stgit).  Use "git pull --rebase" if you decide to work on top.
 
 Non-rebase branches:
 
