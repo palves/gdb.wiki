@@ -1,4 +1,4 @@
-Welcome to Pedro Alves's WIP GDB home page.
+Welcome to Pedro Alves's in-process GDB work home page.
 
 The "upstream" branch is a pristine mirror from upstream; check the other branches.
 
