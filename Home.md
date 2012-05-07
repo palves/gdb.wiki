@@ -6,11 +6,7 @@ Most of these branches are rebase branches, meaning I'm rewriting history all th
 
 Branches:
 
-* amd64_skip_solib_resolver
-
-  See [PR10952](http://sourceware.org/bugzilla/show_bug.cgi?id=10952).
-
-* many more...
+* many ...
 
 Non-rebase branches:
 
