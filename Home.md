@@ -4,15 +4,23 @@ The "upstream" branch is a pristine mirror from upstream; check the other branch
 
 Most of these branches are rebase branches, meaning I'm rewriting history all the time, getting patches cleaned up for pushing upstream (using stgit).  Use "git pull --rebase" if you decide to work on top.
 
-Branches:
+## Branches
 
-* many ...
+### * x86_software_single_step
 
-Non-rebase branches:
+x86 / amd64 software single-step implementation.  Useful for testing changes that would affect software single-step targets, like ARM GNU/Linux or MIPS GNU/Linux, right on x86.
 
-* itsets-v1
-* itsets-v2
+### * force_software_single_step_all_the_way
 
-Contacts:
+This forces single-step for all resumes, even "continue".  Running the testsuite with this serves as a cheap strain test for software single-step, and displaced-stepping implementations (like x86's above).
+
+### * many more ...
+
+## Non-rebase branches
+
+### * itsets-v1
+### * itsets-v2
+
+## Contacts
 * `palves@redhat.com`
 * `alves.ped@gmail.com`
