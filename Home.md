@@ -22,5 +22,6 @@ This forces single-step for all resumes, even "continue".  Running the testsuite
 ### * itsets-v2
 
 ## Contacts
+* `pedro@palves.net`
 * `palves@redhat.com`
 * `alves.ped@gmail.com`
