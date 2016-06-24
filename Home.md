@@ -29,9 +29,9 @@ It's ugly and not cleanly split into nice independent patches, but, it went all 
 
 Same as the previous branch, except with the multi-threading bits disabled.  Avoids the ptrace problem, but breaks if multiple consoles "query" at the same time.
 
-### * x86_software_single_step
+### * palves/x86_software_single_step
 
-x86 / amd64 software single-step implementation.  Useful for testing changes that would affect software single-step targets, like ARM GNU/Linux or MIPS GNU/Linux, right on x86.
+x86 / amd64 software single-step implementation.  Useful for testing changes that would affect software single-step targets, like ARM GNU/Linux or MIPS GNU/Linux, right on x86-64.
 
 ### * force_software_single_step_all_the_way
 
